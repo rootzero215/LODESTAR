@@ -222,6 +222,13 @@
 .reveal .key { background: #eef4fc; border-radius: 8px; padding: 0.5em 0.9em; margin: 0.7em 0; }
 .reveal .key p { margin: 0.2em 0; }
 .reveal .small { font-size: 0.78em; color: #52514e; }
+.reveal .slides section.tight { font-size: 0.9em; }
+.reveal .slides section.tighter { font-size: 0.8em; }
+.reveal .slides section.smaller.tight { font-size: 0.67em; }
+.reveal .slides section:is(.tight, .tighter) h2 { margin-bottom: 0.35em; }
+.reveal .slides section:is(.tight, .tighter) p { margin: 0.4em 0; }
+.reveal .slides section:is(.tight, .tighter) .key { margin: 0.45em 0; padding: 0.35em 0.9em; }
+.reveal .slides section:is(.tight, .tighter) pre code { font-size: 16px !important; line-height: 1.25; }
 </style>
 </div>
 <p><strong>관상동맥질환(CAD)</strong>: 심장에 피를 보내는 혈관이 좁아지거나 막히는 병</p>
@@ -715,7 +722,7 @@
 <p><strong>배정 은닉</strong>: 시험과 무관한 외부 프로그래머가 순서를 만들고, 의료진은 웹 시스템으로 배정 결과만 확인했다.</p>
 </div>
 </section>
-<section id="왜-동전-던지기로-배정하지-않나" class="slide level2">
+<section id="왜-동전-던지기로-배정하지-않나" class="slide level2 tight">
 <h2>왜 동전 던지기로 배정하지 않나</h2>
 <p><strong>단순 무작위 배정</strong>(매번 동전 던지기)도 편향은 없다. 문제는 <strong>우연한 불균형</strong>이다.</p>
 <table class="caption-top">

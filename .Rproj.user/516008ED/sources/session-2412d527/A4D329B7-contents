@@ -41,6 +41,13 @@ base_par <- function(...) par(mar = c(4.2, 4.5, 1, 1), las = 1, bty = "l",
 .reveal .key { background: #eef4fc; border-radius: 8px; padding: 0.5em 0.9em; margin: 0.7em 0; }
 .reveal .key p { margin: 0.2em 0; }
 .reveal .small { font-size: 0.78em; color: #52514e; }
+.reveal .slides section.tight { font-size: 0.9em; }
+.reveal .slides section.tighter { font-size: 0.8em; }
+.reveal .slides section.smaller.tight { font-size: 0.67em; }
+.reveal .slides section:is(.tight, .tighter) h2 { margin-bottom: 0.35em; }
+.reveal .slides section:is(.tight, .tighter) p { margin: 0.4em 0; }
+.reveal .slides section:is(.tight, .tighter) .key { margin: 0.45em 0; padding: 0.35em 0.9em; }
+.reveal .slides section:is(.tight, .tighter) pre code { font-size: 16px !important; line-height: 1.25; }
 ```
 
 **관상동맥질환(CAD)**: 심장에 피를 보내는 혈관이 좁아지거나 막히는 병
@@ -379,7 +386,7 @@ c(per_group = ceiling(n), total = 2 * ceiling(n))
 **배정 은닉**: 시험과 무관한 외부 프로그래머가 순서를 만들고, 의료진은 웹 시스템으로 배정 결과만 확인했다.
 :::
 
-## 왜 동전 던지기로 배정하지 않나
+## 왜 동전 던지기로 배정하지 않나 {.tight}
 
 **단순 무작위 배정**(매번 동전 던지기)도 편향은 없다. 문제는 **우연한 불균형**이다.
 
